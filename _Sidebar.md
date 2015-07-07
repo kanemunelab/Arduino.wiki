@@ -1,1 +1,0 @@
-[Arduino Integration for Dolittle Programming Language](https://github.com/kanemunelab/Arduino/wiki/Arduino-integration-for-Dolittle-Programming-Language)

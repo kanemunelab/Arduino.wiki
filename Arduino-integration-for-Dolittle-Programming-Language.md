@@ -4,7 +4,7 @@ We are researchers on educational programming languages, and we have our origina
 
 In order to support Arduino with Dolittle, we currently embed Arduino programming environment which composed of Wiring and other Arduino libraries, avr-gcc compilers, and avrdude.
 
-We currently make a support for "Studuino" Arduino (Pro Atmega168 8MHz) compatible board with Toshiba TB6552 motor driver IC.  This board is an unofficial 3rd party board for Arduino team.
+We currently make a support for "Studuino" Arduino (Pro Atmega168 8MHz) compatible board with Toshiba TB6552 motor driver IC by [Artec co. ltd.](http://www.artec-kk.co.jp/studuino/Studuino_dl.html).  This board is an unofficial 3rd party board for Arduino team.
 
 That's why we need to show what we made our modification with the branch to original open source Arduino IDE repository.
 

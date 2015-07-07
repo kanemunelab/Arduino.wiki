@@ -1,6 +1,6 @@
 # What we need to make a branch to Arduino?
 
-We are researchers on educational programming languages, and we have our original one, the name is "Dolittle".
+We are researchers on educational programming languages, and we have our original one, the name is "[Dolittle](http://dolittle.eplang.jp/)".
 
 In order to support Arduino with Dolittle, we currently embed Arduino programming environment which composed of Wiring and other Arduino libraries, avr-gcc compilers, and avrdude.
 
